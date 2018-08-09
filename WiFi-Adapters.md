@@ -1,7 +1,7 @@
 ##  Recommended Adapters
 Manufacturers do change chipsets without changing model numbers.
 
-Its best to use this as a guide not gospial. Always verify the acutal chipset with 'lsusb'
+Its best to use this as a guide not gospel. Always verify the actual chipset with 'lsusb'
 
 |Model | Notes |
 |-----|-----|
