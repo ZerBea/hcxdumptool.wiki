@@ -10,3 +10,4 @@ Its best to use this as a guide not gospel. Always verify the actual chipset wit
 |ALLNET ALL-WA0150N | nice for portable operations|
 |Alfa AWUS036H | working, but too much power consumption|
 |Alfa AWUS036NH | working, but too much power consumption|
+|TP-LINK TL-WN722N v1 | v2 and v3 are not working|
