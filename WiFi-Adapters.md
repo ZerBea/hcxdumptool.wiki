@@ -3,8 +3,7 @@ Get information about model, chipset and driver here: https://wikidevi.com
 
 Manufacturers do change chipsets without changing model numbers. Sometimes they add (v)ersion or (rev)ersion.
 
-
-This list is for information purposes only and should not be regarded as a binding presentation of the products.
+This list is for information purposes only and should not be regarded as a binding presentation of the products:
 
 | VENDOR MODEL | ID |
 | --- | --- |
