@@ -1,8 +1,17 @@
 ##  Recommended Adapters
-Manufacturers do change chipsets without changing model numbers.
-
 Get information about model, chipset and driver here: https://wikidevi.com
 
-Always verify the actual chipset with 'lsusb' and/or 'lspci'
+Manufacturers do change chipsets without changing model numbers. Sometimes they add (v)ersion or (rev)ersion.
 
+
+This list is for information purposes only and should not be regarded as a binding presentation of the products.
+
+| VENDOR MODEL | ID |
+| --- | --- |
+| EDIMAX EW-7711UAN | ID 7392:7710 Edimax Technology Co., Ltd |
+| ALLNET ALL-WA0150N | ID 148f:7601 Ralink Technology, Corp. MT7601U Wireless Adapter |
+| TENDA W311U+ | ID 148f:3070 Ralink Technology, Corp. RT2870/RT3070 Wireless Adapter |
+| LogiLink WL0151 | ID 148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter |
+
+Always verify the actual chipset with 'lsusb' and/or 'lspci'!
 
