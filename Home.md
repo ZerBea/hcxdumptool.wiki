@@ -5,4 +5,4 @@ Welcome to the hcxdumptool wiki!
 
 [WiFi Adapters](https://github.com/ZerBea/hcxdumptool/wiki/WiFi-Adapters)
 
-[WiFi Adapters](https://github.com/ZerBea/hcxdumptool/wiki/Antennas)
+[WiFi Antennas](https://github.com/ZerBea/hcxdumptool/wiki/Antennas)
