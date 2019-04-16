@@ -1,3 +1,5 @@
+The best high frequency amplifier is a good antenna!
+
 Useful antennas:
 
 | VENDOR MODEL           | TYPE            |
@@ -8,4 +10,4 @@ Useful antennas:
 | DELOCK 88806           | panel           |
 | TP-LINK TL-ANT2409 A   | panel           |
 
-The best high frequency amplifier is a good antenna!
+
