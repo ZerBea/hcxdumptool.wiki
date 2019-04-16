@@ -7,3 +7,5 @@ Useful antennas:
 | LevelOne WAN-1112      | panel           |
 | DELOCK 88806           | panel           |
 | TP-LINK TL-ANT2409 A   | panel           |
+
+The best high frequency amplifier is a good antenna!
