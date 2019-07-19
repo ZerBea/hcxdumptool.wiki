@@ -12,8 +12,9 @@ This list is for information purposes only and should not be regarded as a bindi
 | TENDA W311U+ | ID 148f:3070 Ralink Technology, Corp. RT2870/RT3070 Wireless Adapter |
 | LogiLink WL0151 | ID 148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter |
 | TP-LINK TL-WN722N v1 | ID 0cf3:9271 Qualcomm Atheros Communications AR9271 802.11n |
-
+| RTL8821AE | Realtek Semiconductor Co., Ltd. RTL8821AE 802.11ac PCIe Wireless Network Adapter |
 
 
 Always verify the actual chipset with 'lsusb' and/or 'lspci'!
 
+The driver must support monitor mode and full packet injection, as well as ioctl() calls!
