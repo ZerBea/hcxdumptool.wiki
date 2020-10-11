@@ -37,14 +37,17 @@ Ctrl+C to quit
  
 If you receive a warning like this:
 
-warning: NetworkManager is running with pid *Number*
-warning: wpa_supplicant is running with pid **Number**
+warning: NetworkManager is running with pid ...
+warning: wpa_supplicant is running with pid ...
  
 Use this command to stop the in-built OS network manager from interfering with the process:
  
 sudo systemctl stop NetworkManager.service
+
 sudo systemctl stop wpa_supplicant.service
+
 sudo hcxdumptool -i *interface name* --check_driver
+
 If everything is in order you will see a statement regarding system calls, and everything being in order. 
  
 rerun:
