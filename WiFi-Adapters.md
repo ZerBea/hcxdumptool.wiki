@@ -16,9 +16,8 @@ This list is for information purposes only and should not be regarded as a bindi
 | LogiLink WL0151 | ID 148f:5370 Ralink Technology, Corp. RT5370 Wireless Adapter |
 | ALFA AWUS036H | ID 0bda:8187 Realtek Semiconductor Corp. RTL8187 Wireless Adapter |
 | ALFA AWUS036NH | ID 148f:3070 Ralink Technology, Corp. RT2870/RT3070 Wireless Adapter |
-| TP-LINK TL-WN722N v1 | ID 0cf3:9271 Qualcomm Atheros Communications AR9271 802.11n |
 
-* kernel >= 5.4 recommended!
+* kernel >= 5.10 recommended (to get full benefit of new drivers/devices)!
 
 Always verify the actual chipset with 'lsusb' and/or 'lspci'!
 
