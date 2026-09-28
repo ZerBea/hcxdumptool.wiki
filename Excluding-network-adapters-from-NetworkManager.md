@@ -57,7 +57,7 @@ You can also change the value of NAME to whatever you want your interface. If yo
 
 `lo      loopback  unmanaged  --         `
 
-`whiteh  wifi      unmanaged  --         `
+`white   wifi      unmanaged  --         `
 
 `root@zero:# `
 
@@ -150,11 +150,11 @@ You can also change the value of NAME to whatever you want your interface. If yo
 
 `DEVICE  TYPE      STATE      CONNECTION `
 
-`eth0    ethernet  unmanaged         `
+`eth0    ethernet  unmanaged  --         `
 
-`lo      loopback  unmanaged           `
+`lo      loopback  unmanaged  --         `
 
-`wlan0   wifi      unmanaged           `
+`wlan0   wifi      unmanaged  --         `
 
 `root@zero:# `
 
